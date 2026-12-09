@@ -1,0 +1,659 @@
+<TMU|<tuple|1.1.0|2026.3.0>>
+
+<style|<tuple|report-book-ars-sasha-v3-rm|italian>>
+
+<\body>
+  \;
+
+  <\sasha-doc-uptitle>
+    Manuale di istruzione
+  </sasha-doc-uptitle>
+
+  <doc-data|<doc-title|Lo stile “Report book ars sasha”>|<doc-subtitle|Lo stile per Mogan Stem e TeXmacs>|<doc-author|<author-data|<author-name|Alessandro Dimichino>|<\author-affiliation>
+    Consulente
+  </author-affiliation>>>|<doc-date|25/11/2026>>
+
+  <\sasha-client-name-for>
+    \;
+  </sasha-client-name-for>
+
+  <\sasha-client-contact>
+    \;
+  </sasha-client-contact>
+
+  \;
+
+  <\sasha-document-wp-version>
+    2026-WP-ARS-00
+  </sasha-document-wp-version>
+
+  <set-this-page-footer|<sasha-doc-mittente-first-page-footer-ordine-2026>>
+
+  <sasha-footer-on>
+
+  <new-page>
+
+  \;
+
+  <set-this-page-header|<value|sasha-page-even-odd-header-indice>2>
+
+  <\table-of-contents|toc>
+    <surround|<vspace*|2em>|<vspace|5pt>|<with|font-family|ss|<with|color|black|<with|font-shape|small-caps|math-font-shape|small-caps|<locus|<id|%1EA6EDC4D68-1EB13C00908--4C0919BA>|<link|hyperlink|<id|%1EA6EDC4D68-1EB13C00908--4C0919BA>|<url|#auto-1>>|Parte I<space|7pt>Relazioni e libri>>>>>
+
+    <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|10pt|par-first|<quote|<tmlen|-21253.6>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|darker grey|<with|font-shape|small-caps|math-font-shape|small-caps|<locus|<id|%1EA6EDC4D68-1EAEDFAD9D0-15E9FC98>|<link|hyperlink|<id|%1EA6EDC4D68-1EAEDFAD9D0-15E9FC98>|<url|#auto-2>>|Capitolo 1<space|5pt>Esempio di stile>>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<with|color|red|<pageref|auto-2>>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB099C86E8-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB099C86E8-49468D5D>|<url|#auto-3>>|<resize|1.1|||<value|section-toc-width>|>Questione di stile>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-3>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB099C1ED0-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB099C1ED0-49468D5D>|<url|#auto-4>>|<resize|1.2|||<value|section-toc-width>|>La pagina>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-4>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|170029>>|par-first|<quote|<tmlen|-63760.8>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB3F15CD90--790CA23>|<link|hyperlink|<id|%1EA6EDC4D68-1EB3F15CD90--790CA23>|<url|#auto-5>>|<resize|1.2.1|||<value|subsection-toc-width>|>Default>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-5>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|170029>>|par-first|<quote|<tmlen|-63760.8>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB0C5B3930--790CA23>|<link|hyperlink|<id|%1EA6EDC4D68-1EB0C5B3930--790CA23>|<url|#auto-6>>|<resize|1.2.2|||<value|subsection-toc-width>|>Moderno>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-6>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|170029>>|par-first|<quote|<tmlen|-63760.8>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB13DEB170--790CA23>|<link|hyperlink|<id|%1EA6EDC4D68-1EB13DEB170--790CA23>|<url|#auto-7>>|<resize|1.2.3|||<value|subsection-toc-width>|>Corrente (ibrido)>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-7>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB098F96D0-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB098F96D0-49468D5D>|<url|#auto-8>>|<resize|1.3|||<value|section-toc-width>|>Il paragrafo>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-8>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1E9A2E4AEE0-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1E9A2E4AEE0-49468D5D>|<url|#auto-9>>|<resize|1.4|||<value|section-toc-width>|>La prima pagina e l'indice>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-9>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB099B5470-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB099B5470-49468D5D>|<url|#auto-10>>|<resize|1.5|||<value|section-toc-width>|>L'ultima pagina>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-10>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB3F14E1E0-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB3F14E1E0-49468D5D>|<url|#auto-11>>|<resize|1.6|||<value|section-toc-width>|>Le macro principali>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-11>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB0FCFA750-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB0FCFA750-49468D5D>|<url|#auto-12>>|<resize|1.7|||<value|section-toc-width>|>Disegnare sulla prima pagina>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-12>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB13E9ECA8-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB13E9ECA8-49468D5D>|<url|#auto-13>>|<resize|1.8|||<value|section-toc-width>|>Logo del cliente>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-13>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB0939AC90-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB0939AC90-49468D5D>|<url|#auto-14>>|<resize|1.9|||<value|section-toc-width>|>Le tabelle>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-14>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB39684010-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB39684010-49468D5D>|<url|#auto-15>>|<resize|1.10|||<value|section-toc-width>|>Revisioni>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-15>>>>>>
+
+    <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|dark grey|<locus|<id|%1EA6EDC4D68-1EB08AB3D00-49468D5D>|<link|hyperlink|<id|%1EA6EDC4D68-1EB08AB3D00-49468D5D>|<url|#auto-16>>|<resize|1.11|||<value|section-toc-width>|>Indice>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<pageref|auto-16>>>>>>
+
+    <surround|<vspace*|2em>|<vspace|5pt>|<with|font-family|ss|<with|color|black|<with|font-shape|small-caps|math-font-shape|small-caps|<locus|<id|%1EA6EDC4D68-1EB3966CAE8--4C0919BA>|<link|hyperlink|<id|%1EA6EDC4D68-1EB3966CAE8--4C0919BA>|<url|#auto-17>>|Parte II<space|7pt>La lettera>>>>>
+
+    <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|10pt|par-first|<quote|<tmlen|-21253.6>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|darker grey|<with|font-shape|small-caps|math-font-shape|small-caps|<locus|<id|%1EA6EDC4D68-1EB13D2D2B0-15E9FC98>|<link|hyperlink|<id|%1EA6EDC4D68-1EB13D2D2B0-15E9FC98>|<url|#auto-18>>|Capitolo 2<space|5pt>La lettera di accompagnamento>>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<with|color|red|<pageref|auto-18>>>>>>>
+
+    <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+      <\with|par-left|10pt|par-first|<quote|<tmlen|-21253.6>>|par-mode|left>
+        <yes-indent><with|font-family|ss|<with|color|darker grey|<with|font-shape|small-caps|math-font-shape|small-caps|<locus|<id|%1EA6EDC4D68-1EB39672678-15E9FC98>|<link|hyperlink|<id|%1EA6EDC4D68-1EB39672678-15E9FC98>|<url|#auto-19>>|Capitolo 3<space|5pt>La parcella e lo statino>>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+      </with>
+    </cell>|<cell|<with|color|red|<pageref|auto-19>>>>>>>
+  </table-of-contents>
+
+  \;
+
+  <new-page>
+
+  <part|Relazioni e libri>
+
+  <new-page>
+
+  <chapter|Esempio di stile>
+
+  <section|Questione di stile>
+
+  Sono˙previsti solo scale di grigi: black, darker grey, dark grey,˙grey. Il nero è il default del testo e dei numeri di pagina. In futuro˙da valutare il darker grey. È stato creato anche un midgrey a metà tra grey e dark grey.
+
+  Sono previsti solo scale di grigi: black, darker grey, dark grey, grey. Il nero è il default del testo e dei numeri di pagina. In futuro da valutare il darker grey.
+
+  Tutti le descrizione dei metadati usano il carattere senza grazie, mentre i campi sono con le grazie.
+
+  La pagina del titolo, con il sovra e sottotitolo sono senza grazie.
+
+  In generale il documento inclusi i titoli numerati e non sono con le grazie.
+
+  L'indice è senza grazie con il black per le parti, il darker grey per Capitolo e Sezione, dark grey per tutto il resto.
+
+  Le tabelle e le didascalie sono senza grazie e l'inserimento è manuale. Il corpo del carattere delle tabelle andrebbe ridotto leggermente (a 9 corrisponde a small, come gli header e i numeri di pagina).
+
+  Gli header e i footer, inclusi i dati societari e il copyright della prima pagina, sono senza grazie.
+
+  <section|La pagina>
+
+  Formato A4, corpo testo 10 TeXmacs Concrete (concrete). Il font per la matematica è TeXmacs Euler New Roman (ENR).
+
+  Il comando per descrivere questo comportamento è \<less\>assign\|font\|math=ENR, concrete\<gtr\><\footnote>
+    inserendo solo euler si ottiene un set incompleto.
+  </footnote>: il primo comando specifica il font matematico e tutto il resto invece è con la famiglia concrete (roman, sans e mono).
+
+  <subsection|Default>
+
+  <\itemize>
+    <item>Margini di default a <math|3 cm>.
+
+    <item>Identazione a <math|1.5fn>
+
+    <item>Interlinea <math|0.2fn>
+
+    <item>Spaziatura tra paragrafi <math|0.5fns>
+  </itemize>
+
+  <subsection|Moderno>
+
+  <\itemize>
+    <item>Margini di default a <math|2.5 cm>.
+
+    <item>Identazione a <math|0fn>
+
+    <item>Interlinea <math|0.2fn>
+
+    <item>Spaziatura tra paragrafi <math|0.666fn>
+  </itemize>
+
+  <subsection|Ibrido>
+
+  <\itemize>
+    <item>Margini di default a <math|3 cm>.
+
+    <item>Identazione a <math|1fn>
+
+    <item>Interlinea <math|0.2fn>
+
+    <item>Spaziatura tra paragrafi <math|0.5fn>s
+  </itemize>
+
+  Attualmente uso il default. Queste impostazioni sono state inserite nel modello in rev.3<\footnote>
+    fino alla revisione precedente, 1.5fn, 0.2fn e 0fn (il default di book e letter in TeXmacs). Pagina a 3cm.
+  </footnote>.
+
+  <section|Il paragrafo>
+
+  Qui è da decidere. Identazione o in alternativa la separazione tra i paragrafi. Nel primo caso considera <verbatim|1fn> (una volta la larghezza di n sebbene mi sembri di più) e <verbatim|0fn> di interlinea. In alternativa puntare su <verbatim|0fn> di identazione e <verbatim|0.5fn> di interlinea.
+
+  <section|La prima pagina e l'indice>
+
+  La prima pagina è composta da
+
+  <\itemize>
+    <item>Una riga vuota
+
+    <item>Sovratitolo <verbatim|\\sasha-doc-uptitle>
+
+    <item>Blocco titolo (default Mogan/Texmacs)
+
+    <\itemize>
+      <item>titolo
+
+      <item>sottotitolo
+
+      <item>autore
+
+      <item>mansione (nel campo <verbatim|affiliazione>)
+
+      <item>data
+    </itemize>
+
+    <item>Cliente
+
+    <\itemize>
+      <item><verbatim|\\sasha-end-customer> [Cliente]
+
+      <item><verbatim|\\sasha-direct-client>-committente [Committente]
+
+      <item><verbatim|\\sasha-client-name-to> [Preparata per]
+
+      <item><verbatim|\\sasha-client-name-for> [Redatta per conto di]
+    </itemize>
+
+    <item>Referente del cliente <verbatim|\\sasha-client-contact>
+
+    <item>Versione
+
+    <\itemize>
+      <item><verbatim|\\sasha-document-pc-version> [proposta di consulenza]
+
+      <item><verbatim|\\sasha-document-rt-version> [report tecnico]
+
+      <item><verbatim|\\sasha-document-sf-version> [studio di fattibilità]
+
+      <item><verbatim|\\sasha-document-rl-version> [relazione tecnica]
+
+      <item><verbatim|\\sasha-document-rp-version> [rapporto di prova]
+
+      <item><verbatim|\\sasha-document-wp-version> [white paper]
+
+      <item><verbatim|\\sasha-document-st-version> [specifa tecnica]
+
+      <item><verbatim|\\sasha-document-mn-version> [manuale]
+    </itemize>
+
+    <item>Dati autore e copyright sulla prima pagina [inserire dalla tendina <verbatim|Formato / Pagina /Questo piè di pagina>]
+
+    <\itemize>
+      <item><verbatim|\\sasha-doc-mittente-first-page-footer-ordine-2026> [introduce anche la nota di <with|font-shape|italic|copyright>. Ricordarsi di aggiungere nello stile le versioni personalizzate a seconda degli anni e del cliente le varianti, es. <verbatim|\\sasha-doc-mittente-first-page-footer-20206-4Tek> che richiama <verbatim|\\sasha-copyright-2026-4Tek>]
+
+      <item>l'indicazione dell'ordine professionale e del numero di iscrizione è obbligatorio per il codice deontologico
+    </itemize>
+
+    <item>Dati autore su tutte le altre pagine
+
+    <\itemize>
+      <item><verbatim|\\sasha-footer-on> e <verbatim|\\sasha-footer-off> [viene richiamato <verbatim|\\sasha-footer-mittente>]
+    </itemize>
+
+    <item>Interruzione di pagina
+
+    <item>Eventuale tabella delle revisione sfruttando il blocco Sommario <verbatim|[Inserisci/Capitolo/Riassunto]>
+
+    <item>Interruzione di pagina
+
+    <item>Indice
+
+    <item>Interruzione di pagina
+  </itemize>
+
+  <section|L'ultima pagina>
+
+  <\itemize>
+    <item>Luogo e data
+
+    <\itemize>
+      <item><verbatim|\\sasha-place-date [luogo e data]>
+    </itemize>
+
+    <item>Inserire una tabella a due colonne
+
+    <item>Le firme per accettazione
+
+    <\itemize>
+      <item>Inserire una tabella con due colonne
+
+      <item><verbatim|\\sasha-accept-cliente [Per accettazione (Il Cliente). Usare se il Cliente è citato in copertina e nel testo. Preferire Committente quando si ha a che fare con un progetto per un Cliente terzo.>
+
+      <item><verbatim|\\sasha-accept-committente [in alternativa al precedente]>
+
+      <item><verbatim|\\sasha-accept-consulente>
+    </itemize>
+
+    <item>Aggiungere colonne al centro fino alla corretta distanza
+  </itemize>
+
+  <\sasha-place-date>
+    <with|font|math=ENR,concrete|Milano>, 14/11/2026
+  </sasha-place-date>
+
+  <\wide-tabular>
+    <tformat|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|1|1|1|cell-halign|l>|<table|<row|<\cell>
+      \;
+
+      <\sasha-accept-committente>
+        Termomeccanica Industriale
+      </sasha-accept-committente>
+    </cell>|<\cell>
+      \;
+    </cell>|<\cell>
+      \;
+    </cell>|<\cell>
+      \;
+    </cell>|<\cell>
+      \;
+    </cell>|<\cell>
+      \;
+    </cell>|<\cell>
+      \;
+    </cell>|<\cell>
+      \;
+
+      <\sasha-accept-consulente>
+        Alessandro Dimichino
+      </sasha-accept-consulente>
+    </cell>>>>
+  </wide-tabular>
+
+  \;
+
+  <section|Le macro principali>
+
+  La macro <verbatim|\\sasha-footer-on> richiama <verbatim|\\sasha-footer-mittente>. Questa mette in orizzontale, centrati e separati da un bullet:
+
+  <\itemize>
+    <item>\\sasha-informal
+
+    <item>\\sasha-email
+
+    <item>\\sasha-telefono
+  </itemize>
+
+  La macro <verbatim|\\sasha-doc-mittente-first-page-footer> riporta le informazioni societarie.
+
+  La macro <verbatim|\\sasha-doc-mittente-first-page-footer-ordine> riporta le informazioni societarie e l'indicazione dell'Ordine degli Ingegneri.
+
+  La macro <verbatim|\\sasha-doc-mittente-first-page-footer-ordine-2026> riporta le informazioni societarie e in aggiunta la nota di <with|font-shape|italic|copyright>:
+
+  <\padded>
+    <value|sasha-copyright-2026>
+  </padded>
+
+  La macro <verbatim|\\sasha-doc-mittente-first-page-footer-ordine-2026-4Tek> riporta le informazioni societarie e la nota di <with|font-shape|italic|copyright> estesa a 4-Tek:
+
+  <\padded>
+    <value|sasha-copyright-2026-4Tek>
+  </padded>
+
+  Per garantire la compatibilità dello stile e dei documenti negli anni, nuove macro devono essere aggiunte senza rimuovere quelle che sono state impiegate in precedenza.
+
+  <section|Disegnare sulla prima pagina>
+
+  Sulla riga vuota lasciata sopra il˙sovratitolo, <verbatim|inserisci immagine qui>, allargato a 15cm. È quindi possibile disegnare sotto il testo per˙creare forme geometriche è sfondi personalizzati.
+
+  Esiste una macro Tkiz da approfondire ma credo che richieda l'installazione di LaTex.
+
+  <section|Logo del cliente>
+
+  Creare dopo il blocco titolo una tabella larga con due˙colonne. Nella prima colonna si inserisce il blocco Cliente già visto per la˙prima pagina con un <verbatim|centraggio verticale> sulla cella[dalla tendina <verbatim|focus / gruppo cella / orientamento verticale>]. Nella seconda colonna si inserisce l'immagine, <math|3 cm>.
+
+  Tramite la tendina <verbatim|focus / cella / orientamento orizzontale> si posiziona il logo a destra.
+
+  <\wide-tabular>
+    <tformat|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|1|1|cell-valign|c>|<table|<row|<\cell>
+      <\sasha-client-name-for>
+        4-Tek
+      </sasha-client-name-for>
+    </cell>|<\cell>
+      <with|par-mode|center|<image|<tuple|<#89504E470D0A1A0A0000000D49484452000000BC000000BC0806000000C249C4AB000001206943435073524742000018956360607CC000042C0E0C0CB979254541EE4E0A1191510A0C482031B9B880012FF8768D8111445FD60D2C61E3C0AF16037015012D04D27F8058241DCC661400B193206C1510BBBCA4A004C8B600B1930B8A406C1F205B2939233105C806B94FA72824C819C89E03642BA423B19390D829A9C5C940F61E205B05E1CFFCF90C0C165F1818982722C492A631306C6F676090B883105359C8C0C0DFCAC0B0ED3242ECB33FD8EF8C628772734A93A17E0289F0A4E68506036936209661F063D067706460284E333682A8E071606060BDFBFFFF672D0606F6490C0C7FFBFFFFFFBDE8FFFFBF8B81EEB8C5C070A0BD20B12811AC96198899D2D218183E2D6760E08D646010BE000CB6681CF67180ED2B660862706770020076854E7230EF13420000000970485973000017110000171101CA26F33F0000200049444154789CEC9D799C1C45F9FFDF4F75F7CCEC6EB20949380421802057008100020964737089801CE152E18B8ACA5790647713D01FEE371E086C0E1041C003440E092A881008C9EE241CE18A0A288780DC72852BC7EECE4C7757FDFEE899C91C3DB333B39BCD26E6F37AEDCE4C7755F5D3DD9F7AEAA9A79EAA824DD8844DD8844DD8844DD8844DD8844DD8844DD884410A59DF026CB4686B532427ED84EB0D05A5B08C8536169665E1A514385D3875AF70E9811FAE6F51FF9BB089F035A34DD13661046B74037326BD5E74FACA0551DEAAEB04B33F180F23822018232020F8183E01EEC5959F7065D36B037E0BFF85D844F86AD1363F42F7C819189988B037C8A3D44F389659A2F3D29DB7204AACEE51ECC83EF82E20A0D4DAF3269DDC8E42AAE719708EA27DDCDB55CB33BDF30894F92CC68B3324F202B39ABC3EDCDD460F7B7D0B30F86084F3EE8B106BDC1E927BA1CDB3CC99FCDCDAF3CF6A64E271446263D12EF8DE3EACEAF814F09FBC62C66CA1796995C6183006D0493CFF3D301EA22C906D10B1717BC089ED85DBF31DE07B558BEBC8D93843A69258B3866EF33C2D9D8BD12C25E23CC1A5E33FEECB93D818A17A4FF25F86D625FB118B2DC7A49EC4AE9B8F58A7E49D9F35CB03BD14ED83E781D65BE1B04D51396FAF3640A0C62D07E019B4EC873B623F94B737DA3F05AD578202ED83615CD5B24E5BBC0DD887E0BB60D943B09CFD89C42EC2B2EEC1F39EA2357E0BCD9D5F63FAFDBBD26636BD6B3611BE18BEB70A656D8B1D198A0062762B4AA3F967609218B01D05D60145699E5B61D6DA2D80C1E7CD151F73E53E9F70D994950C517783791E656552443979BE55544E391857E37B0BF1922FA37D8DF6C14D82181BCBDA0E277A3A4EE457A8C8E374C51F65C692A95595BF116213E10B613E7A13ADDF0203BE0786BDB9F0A1CDF2D3C8B378A96E448128D0669FA272E69FAC915CBB5E1C76DF314A5BDCA6796103DDE6446077B41F9421F216774CF5AB92F58AA3DE6176D3D748C9FE881A8F3671941D985046A74D290396DD48ACE100309FA9E1896C54D844F842CC3BA507CC9388159046CCB6F8A92DF2D278E62584F71015904A6457CE5B10CD4B2362204D78DF053163E85EF54FBACD4B88FD02A89B50562322E07B1E7043CD325FD9F409759D8F815983088880D6AB719377E17BAF00E0267A30FEC2A2BCCD0B1B98B1F400CEB9CEA9F9FA1B1036FE4EEB9C6575BC9DD80B645B940886B76818F234B3C67697CC63E4D9E0D380B2EB30DE7EC0BFB2E7AF6CFA84D6CE9710D901ED0366572C671BE09582824CF6ABA82856640730699B3D6D12697F159A1F3267E23D7DBACF351347A3F421681F9403A41EA56EC989AC3A683856DD58F0C7D0D0FD42513EB18FC3E81B68DC793133165FC1AB1F7556DDD26C40D878097FCEDDF50CAF3F9B777ACE41C9CE282B16683E2F49F7CA9768E9F819AB86DDC8F563DDA2BCCA7F1A37E1A1948DB2C1F53F07DC9A9746F432441D8E71011981CD9614113EDD6945C068172FF11F500D88DA1C6382CEAC97BC823993E6F4F97E451F825223D02670361BBF9359B334F011F040FA2F1F6DF1183D722E7624823147E3BB53183DB29396F8151CB0621153373EE26F9C26CD8CF8A7696CF81356DD55D8D13D112B86496B56248A151D831DBD9EC655D7D2168F15E577790ECCC748F6F18C09068C72A1023B1F40596059F9664F008DA4CFC3ABA4924DF8FEF118FF2354DA6442BEC68C078A3BC655C39F88B20373C64D2430E6C15EB3ACD1C70287E0A6C04B818883133B024BDDCD9323EF6746E7173867F94665EA6C7C846F8B0FC1C80D44EA8FC04B01060483F6BA31C64759814DAD3D88C4CEA68B8B8BCA68B4DE43D42B880A3AAE220730A3F3B37969B4EC9CFD6E0C68D614956330993A81C1A0641573272D03F34390A0023AD16D3091799C73777DCDF73CEDFE1128FB60B4062580FC1BA39F299BE7BC17A358EA3B289B74C53568E3A5AD30073B3619ECBB685CB99096CEE34215C306888D8FF03D722E4E64326E02940DBEFB249E390E4BEF86F807A3DDDB82CE2601F12DF5BFCCECD83BAF8C594D1E98CEAC16B6EC91A0E63073C93E5CF8E06799D1793E62BE8DEF65464F3FC0F55F2D92458946D9818657964DAC3E703B2612D762BCBB89D40595255277048D0D336BBE67DBDE036D76C2F8203660E2CC39A2AB6C9EBAFF7C11643CDA0B4C2B317F86D464FCE41F31260904EE4D27DA84E5DCC56A7D7ACDF20D226C5C84FF6E7C387026BE1F904C7BCF41E478E64CF80B974D7983CB273F419D7C15A37F8B651368446718DAFE527161FA0F78C955418BE081657F01AD1FC4771F47D95720566350192260F4AD5C31A5D07E07C37F4875BF83977C1DA35F27E907FAFEAAA393F8FE4524BB1FC24BFD8D54D75F110EE682453BD674DF461D8EED0495C94F8150DE9C69FB67044DA0DD0D416B67F4BDB41FBE94FA07A7823F112F7907DA4F0469F41B081D35C936C8B071113EC24E68B30BC6CFD8CD3716C5A7CC6AF210DD8E975A1DD8E806D0FB42818DDE3EF96F18BF1D91744BE181B286A09CE1682D5856A019DD9E3BA91FDE162A8F655F00B22FB6B53F967D1243977C943D3767F273F82B8EC0B887E2C5C653DF751CDDAFBC59F53DB7CD8F202618A51505C67F17A28F94CD93F8E00B0887A2BDE0FE0D60D425B476FC9C9E4376E1F249CB686F3A05CD0492DD7F42EB5F8406C86D80D8F0BC346DF1187B4C70992AC51E04C3288440D3190D46BF175A86EFBD86386F226AF7B4CD3A82F3EE8B7015C9BC74F5EA52BADDD520D350D6E8EC71AD5763524F23DC48BDDCC2AC7D12A1D7E92D9665DE293D65CF5782EE2D46A3641F940ADC9149FFC9B2416827CF8FE09BF3701CC173834AA22CC06C8EA8FFC54B9E416BC7EDE8253F67CEC4C7698B9F0213C2CB3A67D13046DA9FE2A74DC5EECE418A0D4BC3CFBC7F6FBAF4033CDEF9D5D0F3627AD2C38CC14B14B547683A2FE2000D41875681F02E571D9D2C4A37ABC9A37DE295E8D401E01E86EF9D846632BEEC4BE2D393B97CE2AF99D5144EF681C2FBE64DFCD449A47AE690EC7A0A4C797FFEF6238E469810B4583618EF11FCD40D686F3500CA198E5DF74D2C798C194BA633ABC9639684476036DA3370CD13B4C4BF51D4420E526C201ADE08CD8BBF8A712E271ADB8254CF2EB42E7D9AF6C3FE96974C39AFA2BD8F4046E27B80F92A331EB891CB0F7F3E2F5DD41C8791D1D9C11FE489B2979F73C4FBC0FBFD7A4BFD85DF362580C5C062A62DAB2B9BF69CE50EB2FA3B5811093C55AE8B2F3F62EEC485B42CFC195ACE4738116537A2AC06DCD45B25CB6AED3C05915694E360F4B5B4748EE100333DB4E51D4418FC84BFF09ECDF03A2FC18A7D1D31365E129CD816A4BABF00E413FEB2F16FD0DA791F56F4CB7849B09CADF0B883D68E19F8EA098C1F45A9E330D60F83C03001DF7B1737F1A7F5726FFD8D790797379186AF3E0EB126E2BB998650507214D3E2FF6676D353C0D9CC78601E29DD8232438300B710B42CDE0B517311CBC177C189288C27839DEC30D809DFDCB91F9EB99648DDD86060C406FC95A41217B36AD8B5A1797C7F2E923A02656F8EEF81EDEC81D67762F9EF602482656F150C2219025FB87709F38E7C7940EF6B7DC168C19857B1233BA20D68CFC68E7C17497D99968E5B10AEE1F249FFA0ADED7F58B1473DED538BCDB50B178DC4B77E81E56C8D970C26B078EEFDB8B1DADDAA0388C16977B519C5AAF83770D425286704DA0DDC7F6EE26950DF66F684473967B9C3F08F76A5EE9167D343E86BD1BAE46494FA25CA1A961E4104B1807404A1E580EFB918FFC7B44FFCE1FAB9C9F58480B05FC6F06DECC82EE9C92960D9E0263FC6E8DB702257F3D3439F2BCADBD6A6E83AEC3A9CD8D7F192413FC9F7FF85D14764BD38D3EE1F8163EF849151ACEC5AC2F5C7968E595A0F187C846F896F055C8A657F058C0A02AD8C016E40CB4CE6367DC0CC45C3D0EA27C0996839953913EF2D2EE7C14320F543C41E87E544820EAA80EFA630FA31B4BE943993EF1BE8DB1B340846674F47A96F634776CF8614DB114825DE4079E3B96CCA1B797966749E8FD857061E3000ED0217817A1EF4780CFB019F41D81A2B1AC34FDE89133B8F4B0EFE4F8804EB058390F01D876347EF45FB76F60578EE55B44F381F80691D7B63AB5F60470F02C0775F21A927854E823E6F4114CBDE9388BD374646207C806F9EE1037936DDD9DB84EFDE399CE8B053307C073B3226706DAEB985D993BE9C97AEF5814928E74EB08606314900A430F4603BC310C9548274C8B4022706A99E97D0E6DBB41F3A2806AE061FE1015A3BDBB1A32DC1A861BAD9B4BDA3F1D438943507CB1985F68287EAA5EE0ACC9CA677D7B7D81B34DA1634B226762A8AB3B098C6A5131FCF9E6BEE188D6DDF87A8DD02EF570E44A5E70DA8C02CC28097EAC2C85B88791DC38B18FD007326DF4336DA6EFD617012BE79610356E42F584E53767044EB37B0EDCD31A62EF8EDAFC1E81F92E8F959A80F7D136A435B3CC6732BDC6C4CFC39CBEB695C753B4EEC18BC44A0802C1B8C1F8C3E675663F0FD5750FC0651CF60FC575091B707E324F2C1497880191D7B805A84B23F85EF0683245A836581E73E8FD8DFA6FDD0A5EB5BCC8D1ECDF11F138D7D3F08C6B3C098F7307E3B983730721596BD25CA022F7923ED13FF677D8BDB1B06EF48EBE5939EC5D3CD68EDA7357AA0597CAF13C73E6C13D9070886E5B8893771A2608C8BF19B699F3807A59E447215A659B5FE84AC1C83DB0F3F77D26DB4C40FC4897C172F95192CD992356BA2BD67DEC870CEDDF56C36740B5CD90C4B37220CC188039242FB6BF0BC550C897DC88A8677436771D58AB94D77D1DAF13C6EF27A8C7E92D9936E01C0673850975D77C7988FCA17343830B8090F20CEC5F8DEBE5891F1F82970227B20E667B4CD3F95595353EB5BBC7586D6BB86A21B7707C6211C8CB013BED9126546A01C271BE92902C602A592A4FC0F18B6EA6D5A16FF13AD3A70E4112EEB8725FCDA27FD8BD6878FA1C15D5B9144868289A5432D016B8320FCE0B5E173D1B2F073A8E8FD88DA32306D1CF09317D33EE9C7EB5BB47EC5C9F32DB6DB6C5F943515CC9188B50B96134CB10BA23FC96AD44288905D36442448E3A53E44CC12B4DCC010E9E8D740B7E62547A1F4BD8892C093E67D85D94D37F75BF9EB0883D786CFC5EC239E42FB3330462392767FD92731FDEE51EB5BB47E415B3C4673C7098C1E751F96F31076AC052B320670F052E025D3D3127538D981EC9C5DDF0DE6A7FA2E58D648ECD88958EA2F74E945B42E3AA6DF562013B71E3B2AE909EA207A83B0E1370CC203CC9E7413C65C871D8364CF02BC9E93987BEC07EB5BAC3E61FE7C8BD68E63E9321DD8F61F70A253806840702F87DC424D8DB1D601F90D821D1D8744EEA2ABF326BEBF74DB3ECBAE7B96E2A56EC5B2D2A249F9298583041B0EE1016C6F166ED7D768E0940D3EE0EB828E3D7872D41D28E74FD89183D15AB21DF34AC76742EB40587E13687C8C8553770629D3496BE7A4BE88CFDC633F60A7A167E1A52E447B3D28D920C642360C1B7E63C275CB1D5E5E752EA88BB12323F153399A3C1DC15984CCF1529F55C272407B9FE0F9E73277D26DB5DC461E662C9982EFBCC89C4306FD34C04D841F484C5FBA2DE25F89E37C69ED3A39FD852AC91F0C22ADC17867D33EE98E7E146450633D983446FE5BD631CC43CB9283B0F442A2B12FE17BC14A015984993055983640EF642F284FFBA0D410C4BA9A69F1CF5771A1FE415B3CC6CC87B62B5AA8761D636035FC850F1E88EF35836C87E1058C7F79FE66031B295A3A4F44D4F5587610DB9FC7E35CCD5CA389D217D80EB8A9BF61FB8773E99481D96FEA82C5E371AC1F63CC6E081F235C479DFC6C20762F19380DDFBA785F7CFF5E9CBA93B19C0389C6CE44D97FA6B96374EF993760B4769C8DA89B516A4430B52E7322A371FB42F0DE5A80C256A2F07BBA33EB44F6C5B7A7F54190CAD1BC700722F62D38B14351D6E65891CFA29C3974E90189C3194093C6F9164E6C246E2278C8A91E70A23B615B670C9C0C038C19F16F20D6B588C48275E0D3C725F32F57B3678E556BC6944B5FE8CE2CFC9E8E61D73E887C93E6C5BB5771F1DA60D51D891DD9163711F8EFFD7434AC585F1D88950F068EF0A2775CBB4A00645F96D6DB0F980C038996C55F06B90A1127BB1148AE33260F61268DC93F55920AFDC011ADC17246A1D4006859D390FECC3964C0F80DB42DA96E07941A307084373C1C2CDC997E4199193246960D980C038596CE1351F675888AA275EFE9312085E68D644FE57D16FFA801211DE26027922F313DBE8E47AFDD07F1BDAEF4BE576B278E8859B871D9F009EB6A925D4BB0A3108965260DDF4EC3EAF90326C340A0B5E3682CF56B44D5F7EA7614C86AF57E69CD2BF5EC848CDC06610B9FC19283FB4190D2B87CF21378DE0C7CEFC3F46C299754F77CACE8E5EBF4BA690CAC4BE0BBF1E144F41711B53DAE798E46B977BDAFDCD59F68EE988865DD8E52A3B2B381B24813BBC8ECEEADE35A6BC7B69272C94F6347C04BCCA57D52730D17AC0E2D1D9F41D803A357B06AB3E5FD1AD25C069B069EFA0BD33B0EC6B6EE40595B17CDFBCCA28084A17DCE81704D86901D02C2BBC9FB68683AA668A3E58D041B562CCD6045EBE27DB1E496F26487228299905332103AA844305A6082EDC4274B1A074088F5824D84EF2B2E7A7077C4BA153BB27D7A3DCB8204BDFD2E383C20F3FA4BD8FAC680B019CA6F180829D6073611BE2F68E9F80C9E7F1B566417BC8C095AA8392BB1A3071A2534BC00C6D818B3D14EA1DC44F85A3123FE6990DBB0237B057B49558A520341B93FFBA322545A86C9FF2A02B18D623BA7506C227C2D685EB805DADC4A24BA3F7E6F642F18402AFC9EFBBB5F157EA187A892741B3F3611BE5A4CBB7F04CAF91D4E6C3C6E6E2C7B29140C20157E0FFBDDEF35A05252AFF785C1D6393611BE1A9CB7A011DBF90D76EC70BCCC049F6A356409528516D39FDA372C906CE32778216A5BA6A32D6EC3125DB44CF5C68CB6E5F5F4ACB9162B725C40F65A078C4AE4E933F74AF8D67BBB6ED56906186DFF8C9058B135466F8D2F498CBCCE9C091F2252D313AB4DC3AFE178BA0EFDDF9AF26E88386F4194EED53FC3B24FC3EF4DB397225E984D53E69D55FA3E25F74B35842D4C3FC8B47D5BDCA6A5E374BADE7B006DFE819607513C86659EA175C9AF98B664CF5A8AAD8DF0969C8AE5B4336D71534DF937249C739D432C361BCBF95AB092406F194A795E4AD9E5859DDAB4A96128913E0CB9E649ADC41D44DABDF5E1A17499DF6039B7E0C40E43D41094B21065A3EC4F11899D8D65E2B42E3AA5DAA2AB277CEB033B637413CA8E6259BFD8A82770B4B52986EDF8632CE73BC1E6BDE57A9E25106AD9E4C6FC1656102938DE0B114D6139D574500BEEA1DA70FC75016304939A4BA4EE2B681F3C37987F6B47C189062B15BB09B0ED9148E4574C5F3CA59AE2AB27BC710EC1A91B116C2E16D9054B7ECE790B36CE818AAEF117A32233C21740EACDA42975A8D4804FE9ECEB06994A9243FC60A475FD6266C79128F53F78C9A0F22B01CF7D0CB7E747A4BA2FC64B2E46949F5E5C7708B67309E72DA83814A206C2A716E0251EC18E04DB9CABE831D4D5CDAABA9CC18E968E16C46E0BF890DB37EF6DDA5C251804C4CAA2B07558CF2A5EABAF6039567AE15C8DAF7F40323181F6893FA07DD28F79EDC323D1DE2C90F46C29194B2C7654A5C5574FF83947BC8FF2CEC677FF8D72D2DBFCA86666749C5E75598315AD9DE7A2EC9FA2448AC91E362D2FF3516918419920B2CA4EAC43ACC79A3873D13094DA13A383B57344FF9986093FC9DBF0E28EA93EABBAE660BCC75176B06F00AAE245A56AEBB45E3AE5458CFE1A7EEAE360114FB1C19A476B7C6C4DE50D26B4C4CF42597311B18B672B95B1BDB3A74B69C94A495E264F55A8A5B2AC67ED9E9221683D3C30AD048CB98759A20337780EAE3FB61BC35FB3DBED18BD0B6D6D1571B9F681A7F6894B819F64171452F616C08DB4749CCE858B46D65CEEFA44F392A958D6CF41A2F9EBC6540063FAC69772A107556303F5D444A3DD88ACCE0B91BEF0A11DE9D2F7D3126FE1BBF1EDD79E5023213B47DA86FFABE812950F3C352FDD01710F47ECD1C04E18BD13864F830EAAA3EF8265EF813137E3B96FD11ABF1BE48FD49B473788594DCD8BBF882DD7030D415C78B52FBF8FB39672DD9026D76C0ACBD75B792133AD422F16E2425D9F4AFED2F11FD3D2F912A2760B14A93A16F1B621DA30099149D0ED0157D01A1F8B3187E3A7778551EA954A27AC544E78F12E213AF4D4B5EB9467D62AD78004EE22ED8341B09C6D51F6FFE2A5BE4DB7FE22B0A0B627304098BE780A56E437880C2B3F81A352649853C6555872AA9F147C2F854A67465533DADBC756AA3FA0CC5D187D6C406639126326E3A5407B1F619938333B26A2CDD558CE66412B6CC0D74B2A2EBEA2542D1D9F41D4E1F8A9F4F2CB3AE82C88026D34DA5F89E7BE8431496C0710303E206F60D4DF6ABAF181C2CCF8386CFBB7281995257BBF84E956AAD173D3F7161E909BB62FEAB8543E59EF560D26FA077CEF716C078C8922D29056AE11B4DC8C56F76339BBA2BD607776DF7B86847F57A5C5574678659D48A46E049EABD1FE87F8EEA3A412BFC14FB4803E0A256368907DF198402A3517DF7D39E83D9BFB06F5FEA9AD0F8C45CB2DD99D0233C8F2A19FDE7EC5C5149A22154462D624E2FA667519B48F5B8DC70578C977D20BBE067FCA1A8272C620E2E07BC1FC5BDFFD184F4FE7EACA9708ACCCA431DE47A4BA2F40CB5F51BC4CA2E7E3127BA33E063CC677E33F427A8E40BBCF562AC880A3393E06CC6D58F67601D9079004C1CCA25EAE59A13CEBDB04591798D7F418333BBE8CF6EF46A421BB8D0F022A0268F092CF01E7337762553B7C5746F8F6C9BFAA4AE02B9B3E016EAF2ACF40A275C9CE18F37BECE84EA5C37C3384AC66158112690BC99D0D07A814B5765E0BCFD7724FEB099E89625B0D8880E7BE84C80AC001F316C80358FE1DB52CFE3AF877F1EB6F34778C06731B4E648F606A5E6FE1B4D510A492D0DC5A2A5029B25792374C8E52F20CA6E6C206ED3F01EC8791EFD13EE18F4C7F3446E3C2645FC2D2FFBB08FFBDA59FC2F56EC18EEC57FB3CD46A5148BC6A43782B29B32FE8D70180FEC39C09F7316DD912D4EADDF122FF4EC7BFF7F4B5D8FF1EC24F8F8FC2F56FC2A93B04777D6C475440D242274B9E93269DAEE4F4C1BEB4361B10E61DDC03FCB53F8BAC84F0425BDC1A88852ED719662E1A86E63738B1C90343F6301F7C5868413A5D2ED99505C6EFC1E824A2860FAC9531984C9A0A70F27C8B9DB7DC82546A7B8C3D1AA57702D90363DDC0ECC31E08CBD23BE15BE3FBD1A57FC8F4F874E636BD903E762546EF08EA19E0258C7E03E1755EFFF035EE98DA9F1B17F51DCD0B1BD0F6F5D8D12FD646F6FEEEE08554863CB2EB24DA9F06EA482CE7F86055848D405BF707CE5B10255A371E611CC218B4F92CAEDE0251C3B0ED18CA0EDC95DD2B5F006A20FC858B46A2E55A628DFB9158338C73EF399115DD2B103992E890CFE2FBC780012FE5624C0FDB6FD10A5CBF0E6EB5369CB7208A8AFE1CDB99BAD61B532D6A215B6FEEC6904A1490BD1B5F9FCB9CC9BFA5357EC4DAC920FD80BC7E69B901AE41AAE5A72FD90765E6A1641C4ED40AE2B7D23E7AA3C0F7C90E1C2AD9B95431E5079E7CEBEBD8D1FD487441A4EE6086369CC676DB8C04331C3719C4C30731C90E915823700ECD0B07C7326D87B5D94462F3B0EDB3D6AE0A560AEBFA25979B3C6282516BE3AFC670167326FE16001DF66E4CCE9F908E5425EBA72EFA536BFF506BF394F4FCF46305EB4FCC7860376CEE24123D0CB04825028243F0EC2C3B501822E076BB68EC523B8E97D6F06DF118DD725A30B3C48254F78378B16B71DC7D300C030DC65F8351119444D26BB47C0E89EC0C3CB50E6EBB0A18616CE76538CEB7F13C82A8BA7E18E4595B7E957964ED4721F72D077CEF237CEF4CE64EB9A76C31E9F86F31196D66DC88657529D0465410726674F021CA88491F92201C4D6B9CA4AFEB45C446D91851E91DBF07FBE2134E0B4E6C34A99EA0F22A0BB4FB09BEFF1A786F627805F4BF10EB055CFD3AC3D447A582C94A13BE47764608B6A909A207DB9977700F2D1D3BE1C4A2681F7CFD7D945E889105286747C0427BBBB1BE09DF1A9F8572A60772AF8B41965ACA0B19F4B11CF0DDF7C09CC1DC29C5238699CA6105AFC936DEEB8E98871C47966D16AB7FEAF555DD2BB619D6908AD183D851633C2519CF5DF03B2999EF006B56FBD63B7ED2D9BAAE7EEB1589E43E9EE71DEA610EF5EDC8C860CE2E83CFA2B9E8C1CDF1F561C1EC3A05DA7C80495E8C320BD05D1FD37EDC1A2A5EE2A11CE18D198DD143B014603EC0C8720044B60F663AF960E9C7B87CF2BF68EDFC37223BA65FE680EEBB5984968E0B11F5FFB23118FD8572B15A25231F73BF4BFE88ABED80E7BD8131A7337BE223A1E52A011C6CBC676211FBE75B370EBDF3C596B11FF400ABD2495EA9E1565E839780A5C6982BB7BFE2A9D11F7EB0FAAB3DBE39D7B7A35BE2F6D9D5DDBFF012C331F6A820ACC002E3FD94D993AFADB5B83284F71DC492203E1B0B71029BC8D6D7915CB90CEC1D70AD1783B4A4F70532805E59AB307D464BC77988FD2340D2D19AFD577611D973C85B32F2B1D026CE903D025EF2655CEF34AE387C79E8F594D8CA77930D16176FB965ECBA97BFFBF9552FF6ED0E8A20C160CE6BC00F77B8E4F1DFBFBD26312F256ABC49760D9E15E98C15C4A24B260257FFBB2FC59526BC1D791BAD7B803A2C7B33BCC409C0CFF9E9E4F780F7B2E92E5A321E5FEF1AC4C2FB06E45F7D11A866342FFE1A96DD8EC1CEC6E8E7A1AFA64DB523A6851A3E8D20CAEF9F68398D2B0EFF67A9CC0DB67AAE2166CD7BBFED908ED521096E597EDAA89EE4FBDB8A48A3F2DD0A6ECC46E37816C98FB7A9DBF9AD2963AFCF534CAF7EEFC017A7DCF4D4D4875F5C39A3470DA24528B45A89C50A90CD501678FE7EC09F43D3665629F3BCEDB1A49BCB273F5198A4F4836ABD6B2832EC4994BD4B30B7D37C84F12F60E5B0DF67F7E369EEDC0FA57E8D65ED9D9EDDFF0F24359ECBA60CAC966FED380D65FF0AA4C44662D5923DCC6DD7970A932ECF8E82EF2EC7A44EA7FDF0974A273732E5774FD72FFAEAE7BA720FFFF6F1E347A6121F1E93D4DD2718F1F736BE8C14451D66AD60BD8498F906D3057CA42CFBB18834FCEEA011133AC78C99958DB3D8EFBAE5CE5FDF5E6D06D540634BE71F71A227E0BBA0F54A0C3F00F5284A37226C8F61D760576FD9016424A2B604F3208FC727B17456DE7D947F832DF10B71A23FC54FA65D5BE2E279CF23BC883002D47E58F6307C3778996EB295D94DB3D7E5BD176166E77160DF04340633604A68D6BEA2AFF15576043CF761947506978D7FA39AACC618F9E543E34F4DB95D3F5011B3AB8841FBA099053FB700002000494441547B9BA114D2EF1091ACA3C3778D2B26724F8333AAF5AC71F7F7C95458A768ED3C0565FF3E6BA62ADBE0A752A01C9CA85A3BF32EDD6F1301DF7D9344620C571DBD2AB7A8F2B65AB2E71ABC6427762CD8D6506B07C7D90B277A125664228A80EC4E14BC642726F58B7578DBC568E9381CAD6EA088EC5013D97B8BB4CD9D775A0DEC2878C9C5187372B5648FC7DBEC6B971E7449CAACBE4945F4AEBEABF15206DF376BE73067FAE739DF8D21F01CE79C3380D606DF33784903E0A888FBA52EF7BD05D72C39689FEA6E6A0051BFC59D187D174E5D7013BE2B888A020A37015E32E0675019327F9B513774DBC2A2CA13FEAAA357E1AA2F93EABE07CB263DED6AADEF3633949B4A2CC24F9EC59C23BACA96D79F685D3C1E513763599B1593BD144A11D5149CAE60A651D9F273F2075B41FE05CB3FB5FAD95FC20B66619B563D17628CEDBBA6C873986B7CE50C49154A913FC04A86FCE0260D2AA23F6B48FEEA570F1FBB7575F20D10668D496179DF22D5FD7B100F3B02CA09DCB5C106C71AE3BD83EFFE152FF967DC9ED918EF3BB85DEF141655991A9C767B1DF616C783F90A865D5032044302A35F45E456B47BCB80927DC6E20330F69FB0AC6DD66E24B6AE4608CB945D345C5F902ED806723E12F93AEDE3C2FA9E6571EDD2F1877BACBA1363EA0B77AF0F15A14AE4FA92EC8860DCE8DC739B9E58F77BB4D68AB6B84D8F3B166D1F8CB039B01AF8379A978959EFD3ED7C908EB02C89EA58D26614A9FB46A2EB1AB0541247AF18F0CECDCC8EBDD17227566487BC79A815C3E484DF161C0F7B1C7976709918946C3A43763B752F7923DE07E732EF94AA9DDBF178DC7E5EB5FC452CEF4837658A2370326EFD5E50E9F0815200EABD61F696877D65DCC2F5E3691B0054170F1F0CD7AE48FF0D3CA6C77745731BB6B343717C4CA55A5EF219508E11149E2B537E867D991EA19BBC8655C32EE0FA4935ED30FD6AB46D373FE58DC3354562149A2759E9D295A0B75BCA2B270DADC176CC966BFC8FBF086CB4841F3C030CBDA179E10ED8E636ECC86E55935D3269426860F21285A05263212758CB4DCEE6F50FCFEFD376EABEDAD7520C29A7C58B461A0ABB2214D7EDB2E161025A9B89F3CD7CAB4A6937186C18339E5A1FDE1AFC5BB0ECCFE54FCD0B1BCD0C81A1F734B9C8338C2BCC270A40A3FD1F317BD2AC5AB764C9A0DB5BB597728A8F97227359D1C8EFD096ECBAFB066DDC318965BF1C09BC5FB9B40380E68E898852BC3E21CE1D52F39C8BCA097FFEE22D89981D5191467CAF0763BFCADCC3DE625D871B9DB76073C4BD192B7AD0DA98F69CF0D85EAF5E687717EABC9053454B6884C5C6E47C8A05828BEFFE3F664FBE9CF68AEFAE1CB62AAC6A6163C7A5CEE74A59CA73939767AD39342C2AB146061BE1953D1125DF6774FC1E9A3BE631443D584BFFB177C29FBF784B62562B869340B6C572142206EDBD474BC742C4FA09ED134A8F1AF60533170DC3D83762459B8205F2C9EFA95554D524FF6B98D60E8D85294418E909C88E24D05E33B3275F538944954044546F04CFA62587D8399942F770283896DB1F0FF48791949D1A7C268DF1EB513150D63168EF08BABD0E5A3AE6B16A58BC1AD3B1BC0D7FD1E2DD89CA62EC5833CA1E8DA00227BF2F287B2B22F56762CC1266764CECF30D15A2EDEE7A8CF36BECE8D159CD9E25ABE470B2F0AD86D9EA39C6AD8491B93764CCA602134A59005DF8EEB9B44FEC37B26750CA2754AE22E40E3415A531E15559C86D2CD7957BB78F50D6B0F4DC0130C6C18E1D89B217D0B8EA5E5A3B8EA66D7EA4A2624A9E997EF7283CFB269CBA31B80920BD48BD1D09FE90F45E3BCED618EB669A17EFDE4FB706E72C77E81E7A0D9673E2DA2D220BACD7DCCE66DE3B0AB3E973D55E9964BD2247C32B1BB45E85EF9DCD9C4937545B52AFC899BE607A6B9032D2E5DC53D8ED957546652BC3BAB5506B86EF5F4362F51F30FE1A2058E31463E144A720F65FE81A753FAD1DC772E58B6523DF4A13DE6EFC2676643FDC647A8689F99854F2267CB7193F7519DA7F01CB0EA6F859914FA19CEFF7DBCD357E7C21B67326BE9B634F97797DB5BCA3124E9BDE0B34C1289FF13F0273067326CDAFE1EABD23F7CD9413A7C070979CC62CD3A0F556AF43C687071FE64CFC2BB3279E8C313F493B080273526B402B9C481362DFC59B6F2E6246C7094C5B5617564C38E1A7DD5E8731A761FC34D9BDD710EF48E64C3C93CB27CCE5F2A60BA94F1C829FBA373D6B07305F605A7CA73EDFD88CC553B02217E2FBF99DC7A2B756C19BCCE4AB4593675D9919A4BF5B1130FE7B183D95F6A6F253F2FA8282096A52F0592856AE1D9F77DAE4B710839AD495C04877B0D999057EEA61B4FB025624D8A6C068C18E8D07FB8F58894E9A3B0F2CCC1E4E78F5A91D10B6CBAE17AEF971516CF1AC233F42AC8BF0DD95086059C3884ADF0290CE5BD008D64F10AB3E1BFD96BDD110EF4AE8DB2B78ED26276F6FE42F74731406A35911F0BCB7F0E404DAAB5BC4B3AFA8560BE7DE6A3907E920B5D84B436458F02E6C805F52BFC5DE78A96FA0BDBF03C1C202C6406CC8E7517CBE307B09C2EB91182281ADECA770646968BABAF8B318DECD36319E19DDA79BA98B9D85E5EC1F1E3250E9AB2963C39735637A396747C04FBE8C78C731F7B065150AD32714F6B1B37716F2284A75DD4B75524BE51BF410BF3108FFF5C09060F58A462CB31A633EC97B586E02844F0AB397704BDA3DE0FAE986D202153E4F35397918B8756B9D17A6F691C569F78F40CBB9A81233E80B5D92A1AF2D971D056D795F6039E0A6FE81D1A73267F273FD53682F506232B75CE44FEF034BCB0D3C65CE25AB597673A061A43E1812F60C22FF0FC5CF90E896D83AA8049938260057AF2ACC1E4EF8C4AAD789C55601F5588E85EF9D093C5994CE4B9D8AB2B60B02F31518F37CCD376247BF8065EF921FFD58687C96227098CAEB6DE0A81C72D20433259E41D9A77379D3734CBB3DB43384BD8DBDFBFE6F279F9B3AB557BA1813BE664A0622A2154AC2CC98524360E5EEA4F077619EC2DF0D75C35505721AE9E36872C5686B53F41CBA1B86A3417D21D82A5504DBDE13AD833EA4B2D333CA525DB889BF63D4ED38F692C2A24ABFF996253713899C116C718387F6E762AB5F80F731960CC195A9889A056A687AFBC057F0130731E788DA46E85A3BEFC38E1E99BF42D820B0304540EBD710F90F9812BE5E89D439EA6F878C6E98B6F89B63F3A637CE9F3FDFFAE453BFD8559398E0B9C90344D4A745949D999893F1B0664C95F471ED6B7777C4DF22B7FB01BD3B6CCA9ECF4950269D674BF4EF887463F25F405E3B2A1863749752EA7551CEE3F57AC4835F3DEC2FAF96B97CED685EB803CA791C27B6399E0B4693EDB82A0BBC540AAD9F0573275ADFC350FB1FA546614B336A7AC7C1D8D603886AC84EF6F0DD0F31E65D845158CE96C1C46D0D760CBCC4F7699F78494D3774617C27348F216A64F1DEA80385529ADFA457B5B2C2D3298542AFF854D4FAE27FDA0E7A3C37E7F50F4F1CEFBAABA669F1A658961922398C3339EC1153A071057CCFF4FA282A314F727F17DC55DEF1EC6F01CB968A0A97B5CCC7F75861A9C8ADB61E39FB9CA6FBDF2A2F7995688E8F41E4EF28EC201AD506DFD518FF65B4B9075BDD498CE595EC16595E85B674B46039ED699B89B55B8F98C0FF29929ECB9AF80B5EF494DE82EF4BA2B5F314ACC8EFAB8B6F2F350E59EA78A9326A6945D6E613A5181655677DF2C3F1BFCD9C5DF0E291D137FEF3F1F73C12AD56843ADF2D266FD1585981E69512DFCBA1549EDCD6234C86B0B28B2A422F32280B6C47E1A7E4594B377CED5B131F7EBC4CF2EA3063E901D8CEE3681F3CF74DC43C80983FD2937AA470CE6A6F281F5A307BD26C74EADB68EF7D9C58B0E49EA840DB39510017B7FBD758F69935933DC021B50FF9871DABC6A3D31BCABC66CBC1B6583CF5D871B7660E2D5F7E8EF3FA3B1F5CEE5BC91F20A6CE4DE693BDB06791EB352D35205CA8A90BFF72F394227158987198D32AB7CCDE5487407660CBF8904A6894ADF7F065CD6DBF8A1F36A644B6EA61F90EC9C49DF8EEA998E858DA277D9DCB27DF572DD93332F78E0B1FDA11CF3D099143C16C8531AB11F537F0EFA2FEA147FAB20509002D9D71ECC8846061560689AFAC9C41101C13816151FBF84F7E342EBB4ECAB54B3F7F812F8979DAD7152F7C2639DA378CB0994752C9A3E9CBE32BD55686C995D78214B41E4E4430BEB3C86AD8F7F86F8EBDBEBB4671D6A2AD4DF5996369ACFF5E615B7C085D7A197664CFFED914B8BF51C2EC51368EF8CFEDBEE5B0439E9EB6CF2700372DFDE20EABCC9B0F2AA53FED7B653C21393F4AD9DAD59A3095A40D2BB79CC7A754E5EB4D3E01942D385277E639E31FBBA942110704FD34E3C908173E3E92E68E43F9DEB26DAACABA32311491C67E5D07B266143A02CBC8A41496C8C319B20374B3E238CB3645642F2AA94CB1BD8D8DE59A3215991C05970CD3E2D53CF9DCF48565E55E4B09B87EEAABCB975F17328DA59A0B1AA12DDE6F1395FA87F0CD4B66E375FD1D27BA142F75465579ADFA18505711C94261A8FEB5F506C9F90CA793184D432CF274EE314FA78EAE646DA46AA428E137CA4B93DB06157E16FAF02BF5EA5492BE9C5C9E6F30467FFEE99EDFF72D8A76E6926DE8327FA6B5B39DE68E895CB8686489CB5784FEA939B63D143BB26DE0A634075795572C05BE0A9E56AD5E134AE4EBADBCC2F35574767D9706A59ECA6C147AC3DF8F1BBEE6E3D776C8B5C58B0689327E767AAFDEBD7959C2DAA2425B3F4C0317DAE0BDEE9F56227F6FC9034FB6694899C4EEC0D3BD242F03FFF338F54783391ACF6DC1975769E97C0C318BF1DC07796BD51BDCD1FB605F06FDA3E14D6A49B0EE9F07F0395AE25B559CD7727DC0AB7D7B975AF365F2E6A2C29642C020FA8DA4CEAEC553AF878E52620D3369E6E4122F4B9210D76329C98BFCE4216295EA6466895CA913AACAC6B194295308A5041BA76F1A5ECB116032F1EFA0EC1D70A2A7A122BFC672FECEE8CD1FA065F18FB868C978BE1B1FDE5B71FD4378CFFD1BBEFB110022A311B34BE57953DD4057F153ABE42D54E2B3A8264FA1755CE29A069412BF2162653D07C64FC51089E4662D496CC93F5F0EE5F858CE8F1436EB29375D6EE5A894EF85AD49981CF9D731B8BAA7571296C4CC45C350F2F9EC6AD0998947DA0BFE943D043B72184EDDFFC3D34B71CC133477FE8E968EC34B15D93F841F7AC48B18FD4A3670C798CAA7FC0D89ACC2B0AA58944AD4536FE64AB5792A4F23881F612DE11DF2B570DEDC52F2C91F56292A45984F3E73BCB0E751AD4D5EEEAE73CFF7D661CE3DA68D573BC73C6B570CBBA50732D6E0277F8797FA1BDAEFC68964F6C64A6B7F112C7B671A1ABF8CC8B85245F60FE167890659945E61184415C52197CEDB9400DEAD6DE0697D204BB13C815D22F9292AB48973FF0AD953AA77914BF2C24E6929697B7BBAE5BC2F8565F776CD7E732128998215B58265D1F42BD46DF17586A80351FE385289F3F1937FC1F7DE4394C689822848AC49A1A4B354917DEFB4363FD580F5C976183302E307334F307BF1FDA5DBF293C3DEACA80CC372E0A83ECB0239EA27E4B595732257E3000F81432AB87415F5B6E852265C33E77542A57CDAB072C33473E1B9DE485CEA781F1F5B69B4B529BA9810DCA805B89DCC1A93E99CFE3DFD77152DF1ADD0EE4124FD2684C311929848C9DDBBAB27FCB4657548D7B62839189171988F0EC0B00BA222E92D2C41D95B91F4F7002A233CFAD17E0B1AEBC5FCAEE95C85DE2303D94962E53AA3B95192E5C4C8EDF866CF9590B35CCFA3B02F5109B94B5D234CC6D0B4D2C74AD075E80E08FB049BEA79A055B8D60E5664BE13B893B6BBEB5913DD92214B4B2EEC5B19E1673EB41DDA3D08C338481C88A83128A70ECB0E3637CBECBA21E9704D2706C9358703F75754BED24F63FCD751D6E8F01D3C0AD05BBFB2DF51B9DA2EF4CC84A19A31B652DA3E73AE125325572611F2267A67CA0CBB566FB214CA9377CCF4C1590EA0EC71D8CE087C1FB47E0BDF0ADF0B2B17B38EED065E2D5B6CEF573682F6AEC18EFE1E27FA1D6C677FC4AA436BD2B1F2C15C4F6581F1BBD0A9A748AEBE8694BBA0C25B83F6C3DF06F3707A9D97CADE62BFA192D75C89F739B2D6E4E8457E21A7532BF9C7F3D2859C2BECB41AF2252CECB8165E26D302156AE9C24E6FA8CC21C78BC8DE57CD9E81F647E2263E0AC230EDBF72C561456BBDD7820A34BC18E8FC1BA2BE10ACFEA5328BD0839B48807E0DDF5D869847101EE7D50F5FAA6620200BDFBF05DC33281C6159E7E8AD76E5E9C732E9D2B75CC0A6420D98FD5D491D3239A42F63B3E7DAF895141B86423763B96B952BBFF8D5D5E81769587A055D136E25D53D0163FA2DBEBE329346D4A304E17F3EC67B0BDF7B0C7804238FA163CFF5313438C0102B4E8F7914CB39A8B675DF6B41091217BDEDCA1AE74A3A90E5C854583120BCEE575A05AB416E0B91D762C8DA5621F7FC3AC7AC591A66BD0BFCBE3F8BAD8CF0CA7D02CF7C07F1FF096B9E62F6F155EF66D12B66352598D17105C63FA8E2C7DAA7A75F862E7DECC086FAA90B64ED6D2DF772B67BEE8F30932223626EF9E5BC3FA5E40F73AF8611BFFC6BA8D21971F27C8BDD37772A99BD540B2A23FCA5533E04D6FD86659FBC7C27C377B9073B724CD14AC161E893AA296C9C2BD595E974C6A854CACFB6D7193F7C9866CC74E2C26C8E721DC7429267A70296B8EF4253A9A84F40FED3ACC44B542A7FD8530B3B2EA8EADED20E230FA49BB9B42CFE3D9E737B7FD9EE19F4EF8608D36EAFE3C2873663DAFD2338331EAB3AFFF5DF74D1C98BF1531F041DD85AFC06D5A2825E66C8757D83D5C55AC21B717B0493CA74DA0A03BD4A5D25AF035B90264F839AFCBA524EE2DC5625CCA6AFE4A985559650B94AA437E9A311ABAEBA092046CE22527F20766C1EB6BF9C96CEB9CCECD81BD33F6BAEF40FE15B97EC4C6BC765D89B3F82EFBE8C157991CDCD5266C46771FEA2EDAA2A6BF6114F61BC8B30E8ECC86D49F497055B3D4444ED34C4DE22F3DB5AA3DFD3C6FF408994F6C1177466C33C27615A35B42C081D9CCE6B440AAE5794BF44F9A5C81ED61FC97C86C90E0653F1580CD0DAB10B76E404FC547ACD527B6B9CD8347C5946EB923FD0DCF98592CBA45488BE13BEB9F34CD0CB70EA666039FB20D608943512DB39003BFA0322D6C34CEF38B6AA32DB27FF0AE3CEC67242DE6A09FD34C0DC37CAE6ED35DED8CCEFA94D77ACB155E46951E1642A47960C4ADE422962873C8A92DE935265875C264CD63C394BC893FB4324F05A6BA87CE12A8387975C82EFAE0902C508F66055563D4EF40494BA1B6BF3A534779E4BF3235B942F2C1C7D237C4BC7E958EA9758CE28DC643000154C5F0FCEBB49B023DB62DBB7D0BCB8BAD0817AF57DBCC4D501E933628635E6257A6F15215C2F5504113CDFDF3BBF38FB6E9DDE2CBA92924BD9EB45775841AD28B4A52B41A18C95B42EB915AD90F859BBDD6496CEB75E7618F24C85E2C0EC49FFA67DD24978EA60BCE46C7CF72D2C27D862D04B81A0B023FBE344AE462596D3D27939D31ED8B31A73A776BD387DE9B6583C84658D4E373FE0FB2B31FE43202B10F642AC7DC148B085A3FB3C3E8732B7E9838AAFD116B759A36761D9335162E1E78EC2F666C956E2B40BA3586EB7AC4C7E65E1887963E711230F7C6EC69877016E597EDAA84FD6FC6BA958FEEE9EDB7B45AAC6C914D6C52E9434B7C38CA9AEECD0B465042CD51A648EDB5141BBD11FFFEF84272EAE508C625CB4784B7C4E46CB99286B5F2C47655DD6A2D29B62773F87F20FE6B2292BCB1716A0760DAFDC13B19DD1F8A934D9DD4731EA50664FFA22B3279E4DE2D387806E030C9E0B7674372CA96EFADFAC268F3993BE8FE14C7CFF1DEC48787B0A845B92BDE9D9302B560A3E4B5DCEC733B2DD7FBA3E393273E88CB1B77DE098D8159985B10AAF2005BF7B23646EBECC9D94BBFBDC1FA1EEC62A9C5DB9EBCA87652BF7642D47D0AEF5EC664377EC9B67EFA793DFE3F2C93FC7AF3B14638EC34DDC85D1DDD9814FA301BDA052B2439F086F1D1AF8BE2CF0FD77B1E56C661FBAB6F9BAEAB3495E5D7109C65F8895DEB21E5D9D2D9F41FB61B7E071286ECF6D605CEC286B5702CBA0F0F514D2AB9F61C088B026E59F3BE5A6A71A3287779E30E506D1915FDB8E84EE7F9C4794904A9173B8ACDBB05C6529699A84642AD7C1AE7AC05BD264F7F9C062C879A7EFF7FBB7AB2C211CF30EEEA1BDE91EDA279E809143701357A2BDF7F112AB11BBAA55116A24BC11B4F934C6046106DAEBE4A74D2F1425BB63AA8F96FB02A7B40FC8F6B5763698D7F432ED93CEC0C81178893B317E3776846CC756A07213A6AF69D2D01EBE51FB2FFBD7EAB332879A6496B7B5B3E734E3456F5496E4891746C43072876ADC32792B45A916A296A79657412558A3CB7104E359CFC6A4F1C46F4D78305EA578BD43C430BBE929664FBA00E5EF8F91D3A93BECD96A8AA891F062809EB5CA544A8716888A651F8F31318C57760F9EF2971543FB8438F54D2761F44178895978A96518DD0512D8744E34E8345B4E606AE5FD851DAB254DFA4FD9A02C92467E3062D683D9DD268E1FF79BD5A3461DF54D5B867C4B7BD62B4A0976547022826DCBDAEC56BA8890A2734D8A30F3A1B42BB0188595A9B0A2159611C46BF57EEB764470A282B204DF97B7D17597360E193DE5EB873DF460A5AF94736A5CC6E3B2296FD0DE744F7A77F88A517B7BDF1ABF1227767E7AF2F67358CE382E1DFF717E9ABB86621A3BB09DFD01D0DE3F30CE21B48FEBBFD084B67F46F0DEDB96A47C0E1883301AA336474C2310C584DD638EAE2B54BD452AB782CEAF9858BD6D3D7CF428A7E50FCDF97145B72C3F6D5457CF1B133D3735DE88B733589B8B524EA9FEA0049734BE76B733E20F2F157ED05B3FA0DCF9721D4E63D0968ABCAC44258C14B79B6B7DFC5A83FE40B05EB6892C53F6C8C55F1F77777526CCCC87F6C6B8F3D05CC9ECA6BB29BB5749FFA076C2372F390A4BEE01A382E5B2DDEBF1BDE9CC392208BE6F7E640BC49D8D6D7D05DF0B34AF9BBA81F60967F797F025D1D6A6E0649B775E19B89DC6A3B6CD88BAEE729BE5CE37F3ADC4D377C71AD744CAB6ACBB6F71526AF1DB6D378B9D3AC94D55CF8172DE9F5CB217797E14A0D5EAE1B14F4FF87472BFE7563A6F96D4BEA9E1ABCDC789CD92DF1CFB4BB726D76E5BDCA69BDB89369C40AAC7437BB760A9FFE3B2A6D742D39FB720CA883ABF96CD8873513BE1DBE2363DEA2FD8CE91B8A9C057EAFBCF223C0CC43034613BDB058BD52B801EDCD4E1CC9DF2705F04FE6FC1D59D636F5511F73437658A7CF4267D20CC990AE5E917E6EFCFFC560A8C96D58D0D5B8F3DF3C0FB5EECFB5D94416BFC2BD8919BF05381245604DCC4DBC00F69D8E2869CE97C0166745C8D661886EF3367D2EBB55EB6762FCDAC260F3739032FF526B6130C3AD9D61E38D16F6247CFC4B2D26497F49EA6DEDC4D64AF0626B41B6EB2FFD21F52B97B33276BF67B586759891E8871EBE7F1924B907487C54B826D6F8DED5C4BD7FBF7D01ACF8E62D3BCF828C4F91A91FA3340963163E901B55EB46F23ADF30EFF0798A978C97F624783E27C8FEC2AC076148C49E2267F4CBDFABF3E5DEBBF1565085DB86A2FD43C6E9CB9D4C0A1BD6939F572145EF23CB40EC658FCF43E4D4E740AA8C5B474CCE282453BA2AC59888A066BD1582B71DDFFD47AD9FEB9C7E9F15128391B31C762CC4E201130EF23E6318CFC92D9131F09CDD77AD750EC11DBF2D3430766A3B00D085777EE779B8A78A7D662C36750B88C5E6F23BB810D2FAB870FD96AFFAF1CB0F05F355FB85AB4747C06D42C943A15A52C7C2F6D062B8DF656806C41D081F6C19FCAE593FE54EBA5FAB752B7C563AC4C6C46246691640D574C5849A98DAFA6C74761E96B814330EA2866373DD5AFB26CE0E80FC26750D812E4BDF49C73D94EEB902D0796F00018A1A5E378B07E8413D923D8965207C4D73AB016BCC4CDB44FFC4A5FAED2BF5E8C6096CADA80FD2B4BA4BBE0A13D90D48DD875819DE6A77E45CB3DC730FB9877FB559E0D19658CCD722ECD6CE7354DE4B49B330F856108F9F9D7B967B004C4309B3B991E7F082FD10AF22D4435A233FB8B25FF8331FFD7D7ABF4EF04904AD0DA713451FF7E22B1B178C974F8A7BD1FD2B8C780CB3298911E4E091B612D45C9DCB083DC855B4B558ED00EF1C05AF2C598DBF401ED936602D7A0ECB5F268F353664FFA775F8B1F383F755B9B62CD61DF41D44F11AB3E580F90F43EA8A91578A99A5D4D1B33C246580B51E85BAF66F4B5C8E5B9DE347C0E66C6B7C737A7063B44DAE07B0FB0427EDD1F450F8C866F5ED840CFA15761DB5720529FB7B54D3063E2DFCC3DA2CFB57763821193F54397D2B90245CB62E7FAE3C302D28AAE5354A6189DA8721E6ABFC2085AFE0F27BA3DC680EFAEC6F52EE6B7FD33A97BDD137EE6A2ED50CE9FB0EBCEC568411BB20B2E41FA8D99674A766EFF4BA194FD26948E7C8062D325F778A96365216030491589F57D233280B6F23B8E8762FA925D50EA0B407A0B797325F3263FD12FF2B0AE09DFB2E420B4B3103B76386E12105092C2F79EC4E4F80D0CF9035217C68FE4A2F8AEEB54B6410EC734FC2D337BAA9C559D8E7F298B722D44DE6F112C65BF6156367C1C9AA11A4C8F8FA27BC97C5A967CA9AA7C7326FC0BDF3B1E2FF9285EF229947F459F65C9C1BA237C73FC5414F762D9BBE22583F8514C02CF9F86E146EC88A447D892281384789E3CDFA2B5A3155FDD8BCBF5B4F5BEA3C3C60A71F82B5ADECE5DBAAE52FB3C9336FB5960F684C5D3403AB4C0C8F2AF1E7173C9C5482B425B7C084AFF9248FD89287E474BC7572BCE2B62983DF11154E351A8E497D24BC4F41BD61DE18518A286A1BD74CCBC7E079FA9CC99780DC2F820FED502D4AB24522FD3BCB081D1A3AEC58A5C86A070A2E3E93657D3363FD2EBB536427CFD90F8EB2276DCB2034A96227B398F4D96D82688432C4574082C4B3765DC88D570571F45872E3393D8D0E3497583A80694FD4B5A3BA6855CB6342E1BBB92CB8E7AADCFB21460DD79696637DD484B7C07A2753F2095F82BC2FF3067C23F38E7EE7A44F6080615047CFD0CB1C62148EA66AC58137E2AC7DD20C3F968488CECC28DFF5D88AA2157F5781F1FA314C30A77F32E3985CF94B7E18BBD32016C47D09EB370277FC26258DA37C195BA9544D71422D1037193202A82722EA3A5631222CB303C8B52AF60ECD7FA3554BC02AC5BA76BFB530DACF8F81B78C93F32F7C8607D92690FEC89E33C026A683058ECDF8392D158D13D039FBC02C4E0793F67F59A0BB9FED8FEE9406DA0B866C9819760252FF23D9DC7E04A02C6B2C42EA80885B01DC178EAD5BAE888E3CE3EB8E31F7D161AA0E59EAD90FA1BB06347E2A75791B31C400523A85E6A3598F7107905237F47F4D368790557BFC6CF26BFD72F328460E047199A974CC5716E6624EF5A00000F70494441540FC2420144A39442FBA4D79BEF46EB19342CFD457F6D37BE21231E6F8BBDA0EEBF1A2B71B6EF1B8C2E8E8D29A5B533BFA1748BE044043F292FC79C61FFF3B5F14BFB379AF5BC058DC462D7A1EC538375FF0DA0D6762C944AD7C6F4A797E8C2702AED4DF7F4AB1C3918F89156D19FCFAF662620BB1D01EDBF81A74F60F6C4AB8BC83E63E901B474FE99694BF61C5079D7339A9A6625F6DE61EA77F0EA7E6CB4ACB62382650B2A67C256C69393BB52422E722B8348A0579CA802114FBB913F0C69F8D417FA9DEC00571DBD0A27D682F6DE0A5CD10A8CEEC690405999319860870FDF35F8E647EB92ECB05E347CE732229183F032EB8B005614DCC46318FB6BCC09899CBC68F19678D6BD441BF623D9FD06A2CFE5F289F70EACE0EB1FBF7D62D23E5D5DABBEAE8DDF64D0DB8BA5EB945AFB0A2BF1E2F89EA4C4A8D705F5485D74E8EFF68AEEFCD0D8B1D7AFDBF5C95B3BFF841DFD5260CAB84F62F83698BD501C02B217467642E43ADA0FFBDEBA9EE637B084BF60E9A788CAA320A3D11EE9FDA040A76EC34D7D8779477E5494E7BC05516275B762474FC04B42A40E3C7739DDAB2771D5D1AB0654FE41821BE2670E77ED97B7B155FD963676A35152514BAD8DD7ED26D7BC1BADDFE2CD330FBCAB5FDD7D65D1D2F10DECE8F5E9ED915661F441CC991C28B6B6788C045B918ABED72FFB0CF48201D6F046685D720576E4FCB44DE762FC9FF049E3255C3F365CCBB4765C861D9D114C2AB140EB5568FF4BCC9954726BC24D1864688E8F41F108A21A513678C966664F9CBB3E4419601B5E0C2B575F8497BA0FA3D7E07B6771F9C45965C87E36623707B13702466BB49EBE89EC1B18DE58F13CC6FC336709F42FF6D7F2D7D562FDC4824E5FBA2D8E19C56513FE5E324DEBE226947327C830B49FEEE0981FD13EE107456967C4BF81EBBFCCBCC9FDBFF8CF2604688BC758237B32C4FCA3A6DD395A3B7F881DBD38581B52D620DE382E9BF474FF0B5A1E03EFA501987BD89B65C97EE1FD3B21EA97D991DACC6C06DF7453B8F5EF8C8E1310EBE738F61F69EDE8D36C984D2881E625FBD3C51F51FE1FE9A2D6708F0EFE7F7BE71F1D5579E6F1CFFBBEF7DE49321020FCF04771A955396DB5B815BA6D41312141596AA57A80EE6ED7DAD595AEDDA52D24937ABA7A7272DA733424315B6975D9AE3FF6D4D22E766DEB9E458164060A689168DB3DAC9EA247575ABA05B49A0492CCDC7BDF67FFB893C1740284803009F3F92B3973EF7BDF77E6993BEF7DDFE7F97EFDB48DD6E2E57704C15979FE3A3B017F3C566E2C27F4BE8B895D929BB70FAC44B8FA5E125B1F22B1633C005F4DCD01E73B80873293D0EE63D425979CB5BE8F456A3B6EC6B015AF6431CA54A0EC8411B5637AFF1BAD5F27F40F11A63F4FEBF5AF9FE69E0E8BC20AF8651B0CB192369C92CA480FDC01E44DAC3D8071A2BBBCEB7D1132FF415D721E0EEBD0E6FC9C2EBD0D7E46DF3B452990D38956A551C14E1AAC2D41399347D4CE7D37BC8D959FA0B89DD6EB779DE65E0E9B3357F1341C664CFE3A8E7B5BCE0F16E947E46F90701F96EFE1C466E1A7C1B80B113B1791B2489BDE85D0FF35D6DCC6776E3E73CB6DE702461D20F4039476D0DA60C30B46DC5618BB8796F77EE9F1781456C02B6288588C13FDF284FEDD342F8876DE56B52F46FA1F429B4F1306A0543C4A4073200CDE46AB15B45E3BF8677245A74B59DF45187F1226C8E0DBFD43AEF59FEB2CDB60B8B4620ADEF643B91DEE759D2E7B7B9610C8DD68ED8064F74CEC2523BECE1958673F118535A569AEBE1BEBDF41E8F713060F5356D5967BADAD663F656F2E250CB7447AF3369B5E2C215A56D374ED60C5DADA2D954CE8DE8CEBEF46D389B8BB31DE73D425EFE7AEED1F38C3232B5C56A52E65C6D475F8BA93BEF9B70350BFF913BCDAF5538CDA80E345B63E42F4ABABD4C999D415188515F000CDD58F20EA9384DC952785DC3B6D1E3027D29AD75151491834D154F5585E3B5A0CCAB91AE354441F948EE1B833F14A5611FA3B496C5D7646C653C8D427BF88A376E3C66EC7B8D351EE03D475FC0CF19EC129F973B451586B119BCE9D2332F52CF6F89429BC800768A9FA659E17D4EA673E08F6111C77522ED9CCCFFC88B8FEC6906D345FD781B53FC0CDBA1C2A15DDA1823418F77C947A9444EA86F77A2805C59752E368481D9DC686FA4544F646B9C32148588213BB06A526106420F0F722F60E947A18C71B48D39C3AA88D51466106FC1F53BB691A4EEC5F31B1F71306910A55E8EF2663FFE1B89B20226B481FFE3A2AACC6FA9FC2EFFF77448430046DE2287D2FAB9EAD38832339F3ACE874A9DFFA21EA920D94CA4E7AEDE2DC6BAD95BB719C4564FAD78192C8BEC8275B1EDE879204CD958F60D9030C04FC8574A7CBCFC6504E07A3E49B6A66A3CC1CC446B9AD41F05BC4FFDB13160AB456ED81EC8715B19144C701B4FE725698F30A4CFA46E0B141E735A41CBAF454F61F38C813CB434633E53D972374E09554A01C481FF92BE0A9DCEB9189C59DD475BC8076EEC5712713F8A04C2912AC637507287E439019509B381F2F560E8CCA87FFD171876FAD791ADF5F8E84BFC7863E047F4F4BCDF0FD3F07F320A1DF1315203880FA78DE1187E54ADC702733A63C4DA2234162DB55D41E352E2B58EEDA3E89AF3E3D78D930DDF71AF0063604BF0F140B59BD65E61F9D29B4547F9730FC1441FA97B9E98B76CFC7358F23F67690DEEC1DBE944046B6165F008C8E8007B8BFFA29089620722BCDD54F9DF8846310EAB7502A1D258F5B50725EDE315A2DC08B5F8C1B5B88295903F21CFA0F3B49241F6475C78D24365F9897E270B6D82086BA8E3BA94BFE9420F33C4E6C3D0D7B8E16BEAF5DDC8DD80DB9F40CE356A0F5CD43B6D5BA60178E7B1D61FA7B59950910C663DCCF0065D93A640FA546ED83EB2899D2645953F33C30B4284F43CAA1874FE0308750E6A2E427B454AFCF3B4EABCB10191F95F22B40BD93778C958BF1FB2373B448C1D643992B51FA4A74782756FF1F895427D29E246E1EA3B12ABF8DD3494367197D3D1588B904C97C1461732E9F7CB90AA9DFB68858D98D8419C864C6D3FBBB29C051BF256B9F24F413285D01024A2FA5E1A907681CA25EF8DEF9876848DDC691F48B68A711ED946713BEA2D7B50B128CDA65DDD173873F11FD411C57FF336E491BA5E396E178ABF9CA10BA36CA7E09C78B1D352295FCA2E571AA1E65AFC1EFBB8720B39DD07F3B574F6443D0FA02DCD24F63BC6FD0E71F7BE7B1B6FDC3D475AC24B17519B5A94ABEB6E5E4F35056EE8D71A4A7196B5F42D9AD78F136B4D940EDA62B72C7D8600F7E9A68EECD149433B80CF2FE857B11B6646B8641F82887CBAE3DE6351BAB025A6AFE09254B0832BF8E7C71B3B5810012969DF4380A84B113F04D0BBB109E4180F41110998D27FF4262F365ACE82CA33E359DBAD4B750FAAF23C17D03A17F08FC216A28A766B8AF7227CDD5DFA465C17CE06304FE2D0499274042241BF861F802EF54BC7ACC3E697D35B1F80368BD01C7A408F4EC931ED7DA9969B4FA364ABF1A2DC5F683E35D8E8E3D415DFB2C00C4ECC8ADAE389EC192AFC46CC31F1264C5E65D4F83FE8B135EBBA96A2BBABF86A0FFC751E186FF1241FA73C4CF7BE0A4C751208C9D800748DB6F13F4BF9E2D0807E32D439C5D4CECD98E48278EF3E55CD1A73120F220CDD7BD32A88D863D1EBD07BE4F22B581BAD41758D9710971FD062D558FA3ECA30CBC679124D88E6316AF00889E88B559590A3F20502353F45A53F932D6DE4490D919190364C0713F88727F486DFB52543037FA220E5471AB59796DF89924B0275A7A0C40AB45D46EBAF8C4D75EFC5BCAD4E791E046C4AFA2A57A7D9EE1D828626C05FCB7AAFE1751B71264F6E1966483DE4C423B57A1CD79392B9568D36A3D41AC29AF8DCCA19918EF7A62654B31CEA3C4D42F3862DBA94BFE2356DF82F11402F8198BC333C7ED8F92F7E58434B44A5336C2800768AD7E032B4BF1D39BD0260A7AA53E84E33D8171EF8EF22C2472CB4066B3EAD9D241E7AF5DDC0DF649F4C0C3AB330DE50D2F95BAB1EA304D95FF49EBF50747DCFF02616C053C4073E5760CD5A4FB1E47C2EEA356D7599BFA30384090BE87B2F1770C99CC14DA9904BECD4D7B1C6F3C6EC9B538DE37D1FA2F09B3169D5ABD4249EC04DE54F67DC0807E4637197B6A2A5BF1CA8328792DF7BF22EAA3F1DEA5C86C41B810D377617E77F48F0832DDEFD2F658C6CA8D2377461F858CAE559AE1725FD5ABC02DD4B67F18BF7F1EA267A0C562E5151CBB8DA685FB8E79EE9AEA27A9ED7881209887B235C07C94BE086DBCE8215745C1E5677E4E63E5F1375F444FC9DDE1857718A7BB4E695C4792AB716277E6BE8C36F83D36780E916741CD429B5BB2AB4F1548F8A7C060CDFDD6CAFFA13699C2739710FA20F26778B179C03953233C36037E8068E96E780E810DA2E94DDE80D207F10FFE8AB6CFAE07D6B3EAD952D491D9185B8F71A3D4641B02A6FDB8EDADE874A13B1EC5BB02A48B97DE1CF91DFE2BA98928F50590E8F923F09F476479CEA437D15E85E57368AD716310C81072E34AD0C91F10064B501A4AC739A47B3ECB3914F0636F4A3352BA374D04B316780E67EA2EEA3A1EA2BEE366C2DEF2ACA1723A9B7519E5DF8B1EDA8A7300A72786A22C278DA4E83AA534054F4D05797F54D06E40C98E418ED4625E06DECC6D3089BA6AC87682CC16C4EE250CDEA6AFEBDF50F6FB23EED328646CDFE14F06D7FB24DA991EFD231F41EB8F10047F472C3C4822F922303772167741C2DDC4E71FDF93CA09E3A0A33BBC56803AB5A2E520E8C5355D2815C70620EA266A37FD17AEB78F902B10990B2A96DB2BC0CE62E5C6F23CB1AAB6457FA03E752BC63DC87DD7BC36F4C5C62EC5801F205447B0996D205762DC8A9CD8A7A86928BD280AB2014F3CB53D2F57BFA14173786E29E3BA7C1A976788A989881A17D9F169103935578DB69AFD2452BB70DC9BF0FB419B8B11BD99C05A947671DC48A311A25F21ED5C404C7F00C8F7BF5D53F5F353EACB28A618F003B4566D05D9C6D7765C84047349070B5054829A81E778E044EBE9612640D9CD79E7F7CEBF0C7898DE292175C9830831900958016541E9C9D4263F8EC4BA30D24DFFB4B7583B339DD7CE71516D04992A9CD8C448AA501BD026CAF55759F3DEB425C81C46B10F65C79F8EB7662C51180950854AEDA638DA5C85E8F9286A808F01AFA3CBAFA669CEE0159755ED55B85E3B8EA3737AD6C1BBF767248A7C110B58B4BE8935954F9F7C9F3A16A06844310B510E281FE4104AFF0AE11760F780EC21FED66F685CE6BFD7E2A4A38D62C00F9786064DEFFCCBB06A22AD0BF2652612A9CFE07A3F8ED6B7071E1CB353A0DCDFD97C1CA521D3BB88FBAFDB34A2BEAC58E7527EE99FA0F424F0BBE8EADF7FAE1B470C9762C09F2EEA374E47955622E14444570053B04C46A9C960270353506A5C34D541A1D5C273792E7DB62806FC7B4D4383E6A5CB1DA64F37A8741C6327A39C098879F94CFB1B152952A4489122458A142952A4C868E3FF017D8D63ECC8728B3A0000000049454E44AE426082>|png>|3cm|||>>
+    </cell>>>>
+  </wide-tabular>
+
+  <section|Le tabelle>
+
+  Conviene usare il formato minimalista Three line table.
+
+  La prima riga in bold.
+
+  Font concrete sans corpo 9.
+
+  La prima colonna in italico o meglio ancora in <with|font|math=ENR,concrete|font-family|ss|<with|font-shape|slanted|oblique>> [premendo italico con il testo in sans viene automaticamente selezionato oblique anzichè italico].
+
+  La spaziatura per tutte le celle pari a <math|0.15fn> o <math|5pt>. Sopra sotto destra e sinistra ovvero <verbatim|Focus / Cella / Spaziatura / Tutto>. L'allineamento orizzontale o verticale o centrato a gusto.
+
+  <\padded>
+    <with|font|math=ENR,concrete|font-family|ss|<with|font-base-size|9|<three-line-table|<tformat|<cwith|1|-1|1|-1|cell-hyphen|t>|<cwith|1|1|1|-1|font-series|bold>|<cwith|2|-1|1|1|font-shape|slanted>|<cwith|1|-1|1|-1|cell-lsep|0.15fn>|<cwith|1|-1|1|-1|cell-rsep|0.15fn>|<cwith|1|-1|1|-1|cell-bsep|0.15fn>|<cwith|1|-1|1|-1|cell-tsep|0.15fn>|<cwith|2|-1|1|-1|cell-halign|l>|<table|<row|<\cell>
+      prima colonna
+    </cell>|<\cell>
+      seconda colonna
+    </cell>>|<row|<\cell>
+      testo
+    </cell>|<\cell>
+      descrizione
+    </cell>>|<row|<\cell>
+      altro testo
+    </cell>|<\cell>
+      altra descrizione
+    </cell>>>>>>>
+  </padded>
+
+  <section|Revisioni>
+
+  Dopo la pagina del titolo e prima dell'indice è possibile inserire una tabella del tipo
+
+  <tabular|<tformat|<cwith|1|4|1|3|cell-hyphen|t>|<cwith|2|4|3|3|cell-halign|l>|<cwith|1|4|3|3|cell-hyphen|t>|<cwith|1|4|1|3|cell-hmode|exact>|<cwith|1|4|1|3|cell-width|262972tmpt>|<cwith|1|4|1|1|cell-hmode|exact>|<cwith|1|4|1|1|cell-width|129877tmpt>|<cwith|1|4|2|2|cell-hmode|exact>|<cwith|1|4|2|2|cell-width|126731tmpt>|<cwith|1|4|3|3|cell-hmode|exact>|<cwith|1|4|3|3|cell-width|526019tmpt>|<cwith|1|1|1|3|font-series|bold>|<cwith|2|4|1|1|font-shape|italic>|<table|<row|<\cell>
+    Data
+  </cell>|<\cell>
+    Revisione
+  </cell>|<\cell>
+    Descrizione
+  </cell>>|<row|<\cell>
+    26/08/2026
+  </cell>|<\cell>
+    Rev.0
+  </cell>|<\cell>
+    Documento interno di 4-Tek
+  </cell>>|<row|<\cell>
+    16/10/2026
+  </cell>|<\cell>
+    Rev.1
+  </cell>|<\cell>
+    Prima specifica pubblicata
+  </cell>>|<row|<\cell>
+    21/11/2026
+  </cell>|<\cell>
+    Rev.2
+  </cell>|<\cell>
+    Modificato il link del simulatore (Capitolo <reference|simulatore>).
+
+    Aggiunto il Capitolo <reference|max_power>: introduzione della modalità operativa “Max Power” e relative deroghe ai parametri standard.
+  </cell>>>>>
+
+  prima della tabella, inserire <verbatim|Formato/Regola/Estendi>: sul campo verticale inserire un valore tipo 0.8pag per posizionare la tabella in fondo alla pagina e sul campo destro 0.1par per centrarla (non serve se la tabella è impostata con la larghezza automatica).
+
+  Conviene eliminare l'intestazione per non appesantire la pagina <verbatim|Formato/Pagina> togliendo l'intestazione.
+
+  <section|Indice>
+
+  L'indice potrebbe prendere un'intestazione errata. Esiste una macro da inserire nell'intestazione <verbatim|[Formato/Pagina]> che si chiama <verbatim|sasha-page-even-header-indice>: per ora bisogna inserire il numero di pagina manualmente.
+
+  <new-page>
+
+  \;
+
+  <part|La lettera>
+
+  <new-page>
+
+  <chapter|La lettera di accompagnamento>
+
+  Usare il template di lettera con lo stile <with|font-shape|italic|ars-sasha>. È ispirata al modello di KOMA 2 di LaTex. Non riesco a inserire i segni tipografici ma è abbastanza rispondente. Rimanere su una solo pagina.
+
+  <new-page>
+
+  <chapter|La parcella e lo statino>
+
+  \;
+</body>
+
+<\initial>
+  <\collection>
+    <associate|font-base-size|10>
+    <associate|page-medium|paper>
+    <associate|page-screen-margin|false>
+    <associate|par-first|1.5fn>
+    <associate|par-par-sep|0.5fns>
+    <associate|preamble|false>
+    <associate|stem-doc-id|F4CDC60B-905C-4F70-8383-FC19E0BDAED0>
+  </collection>
+</initial>
+
+<\references>
+  <\collection>
+    <associate|auto-1|<tuple|I|3>>
+    <associate|auto-10|<tuple|1.5|6>>
+    <associate|auto-11|<tuple|1.6|6>>
+    <associate|auto-12|<tuple|1.7|6>>
+    <associate|auto-13|<tuple|1.8|7>>
+    <associate|auto-14|<tuple|1.9|7>>
+    <associate|auto-15|<tuple|1.10|7>>
+    <associate|auto-16|<tuple|1.11|7>>
+    <associate|auto-17|<tuple|II|8>>
+    <associate|auto-18|<tuple|2|9>>
+    <associate|auto-19|<tuple|3|10>>
+    <associate|auto-2|<tuple|1|4>>
+    <associate|auto-3|<tuple|1.1|4>>
+    <associate|auto-4|<tuple|1.2|4>>
+    <associate|auto-5|<tuple|1.2.1|4>>
+    <associate|auto-6|<tuple|1.2.2|4>>
+    <associate|auto-7|<tuple|1.2.3|4>>
+    <associate|auto-8|<tuple|1.3|5>>
+    <associate|auto-9|<tuple|1.4|5>>
+    <associate|footnote-1.1|<tuple|1.1|4>>
+    <associate|footnote-1.2|<tuple|1.2|5>>
+    <associate|footnr-1.1|<tuple|1.1|4>>
+    <associate|footnr-1.2|<tuple|1.2|5>>
+  </collection>
+</references>
+
+<\auxiliary>
+  <\collection>
+    <\associate|toc>
+      <surround|<vspace*|2em>|<vspace|5pt>|<with|font-family|ss|<with|color|black|<with|font-shape|small-caps|math-font-shape|small-caps|<locus|<id|%22FC0434B98-22FC83BDAE8--4C091BA4>|<link|hyperlink|<id|%22FC0434B98-22FC83BDAE8--4C091BA4>|<url|#auto-1>>|Parte I<space|7pt>Relazioni e libri>>>>>
+
+      <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|10pt>|par-first|<quote|<tmlen|-21253.6>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|darker grey>|<with|font-shape|<quote|small-caps>|math-font-shape|<quote|small-caps>|<locus|<id|%22FC0434B98-22FC83EB458--2C7612A8>|<link|hyperlink|<id|%22FC0434B98-22FC83EB458--2C7612A8>|<url|#auto-2>>|Capitolo 1<space|5pt>Esempio di stile>>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<with|color|<quote|red>|<pageref|auto-2>>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC4D52028-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC4D52028-49468F47>|<url|#auto-3>>|<resize|1.1|||<value|section-toc-width>|>Questione di stile>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-3>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC8351900-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC8351900-49468F47>|<url|#auto-4>>|<resize|1.2|||<value|section-toc-width>|>La pagina>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-4>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|170029>>|par-first|<quote|<tmlen|-63760.8>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC53FD6D8--790C839>|<link|hyperlink|<id|%22FC0434B98-22FC53FD6D8--790C839>|<url|#auto-5>>|<resize|1.2.1|||<value|subsection-toc-width>|>Default>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-5>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|170029>>|par-first|<quote|<tmlen|-63760.8>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC4D7E548--790C839>|<link|hyperlink|<id|%22FC0434B98-22FC4D7E548--790C839>|<url|#auto-6>>|<resize|1.2.2|||<value|subsection-toc-width>|>Moderno>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-6>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|170029>>|par-first|<quote|<tmlen|-63760.8>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC53F1AE0--790C839>|<link|hyperlink|<id|%22FC0434B98-22FC53F1AE0--790C839>|<url|#auto-7>>|<resize|1.2.3|||<value|subsection-toc-width>|>Ibrido>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-7>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC541C3A8-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC541C3A8-49468F47>|<url|#auto-8>>|<resize|1.3|||<value|section-toc-width>|>Il paragrafo>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-8>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC4D33E88-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC4D33E88-49468F47>|<url|#auto-9>>|<resize|1.4|||<value|section-toc-width>|>La prima pagina e l'indice>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-9>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC4D6A9F0-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC4D6A9F0-49468F47>|<url|#auto-10>>|<resize|1.5|||<value|section-toc-width>|>L'ultima pagina>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-10>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC83A8E38-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC83A8E38-49468F47>|<url|#auto-11>>|<resize|1.6|||<value|section-toc-width>|>Le macro principali>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-11>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC83B9740-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC83B9740-49468F47>|<url|#auto-12>>|<resize|1.7|||<value|section-toc-width>|>Disegnare sulla prima pagina>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-12>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC83C8C30-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC83C8C30-49468F47>|<url|#auto-13>>|<resize|1.8|||<value|section-toc-width>|>Logo del cliente>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-13>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC521A3C0-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC521A3C0-49468F47>|<url|#auto-14>>|<resize|1.9|||<value|section-toc-width>|>Le tabelle>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-14>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC8418A00-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC8418A00-49468F47>|<url|#auto-15>>|<resize|1.10|||<value|section-toc-width>|>Revisioni>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-15>>>>>>
+
+      <tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|<tmlen|106268>>|par-first|<quote|<tmlen|-53134>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|dark grey>|<locus|<id|%22FC0434B98-22FC841F6B8-49468F47>|<link|hyperlink|<id|%22FC0434B98-22FC841F6B8-49468F47>|<url|#auto-16>>|<resize|1.11|||<value|section-toc-width>|>Indice>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<pageref|auto-16>>>>>>
+
+      <surround|<vspace*|2em>|<vspace|5pt>|<with|font-family|ss|<with|color|black|<with|font-shape|small-caps|math-font-shape|small-caps|<locus|<id|%22FC0434B98-22FC842A848--4C091BA4>|<link|hyperlink|<id|%22FC0434B98-22FC842A848--4C091BA4>|<url|#auto-17>>|Parte II<space|7pt>La lettera>>>>>
+
+      <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|10pt>|par-first|<quote|<tmlen|-21253.6>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|darker grey>|<with|font-shape|<quote|small-caps>|math-font-shape|<quote|small-caps>|<locus|<id|%22FC0434B98-22FC52209D8--2C7612A8>|<link|hyperlink|<id|%22FC0434B98-22FC52209D8--2C7612A8>|<url|#auto-18>>|Capitolo 2<space|5pt>La lettera di accompagnamento>>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<with|color|<quote|red>|<pageref|auto-18>>>>>>>
+
+      <vspace*|1em><tformat|<tformat|<twith|table-width|1par>|<cwith|1|1|1|1|cell-hpart|1>|<cwith|1|1|1|1|cell-hyphen|t>|<cwith|1|1|2|2|cell-valign|b>|<cwith|1|1|2|2|cell-halign|r>|<cwith|1|1|2|2|cell-width|1.8em>|<cwith|1|-1|1|-1|cell-lsep|0cm>|<cwith|1|-1|1|-1|cell-rsep|0cm>|<cwith|1|1|1|1|cell-halign|L>|<table|<row|<\cell>
+        <\with|par-left|<quote|10pt>|par-first|<quote|<tmlen|-21253.6>>|par-mode|<quote|left>>
+          <yes-indent><with|font-family|<quote|ss>|<with|color|<quote|darker grey>|<with|font-shape|<quote|small-caps>|math-font-shape|<quote|small-caps>|<locus|<id|%22FC0434B98-22FC8423950--2C7612A8>|<link|hyperlink|<id|%22FC0434B98-22FC8423950--2C7612A8>|<url|#auto-19>>|Capitolo 3<space|5pt>La parcella e lo statino>>>><datoms|<macro|x|<repeat|<arg|x>|<with|font-series|medium|<with|font-size|1|<space|0.05fn>.<space|0.05fn>>>>>|<htab|5mm>>
+        </with>
+      </cell>|<cell|<with|color|<quote|red>|<pageref|auto-19>>>>>>>
+    </associate>
+  </collection>
+</auxiliary>
