@@ -16,10 +16,10 @@
       </compound>
 
       <\src-license>
-        This software falls under the <hlink|GNU general public license,
-        version 3 or later|$TEXMACS_PATH/LICENSE>. It comes WITHOUT ANY
-        WARRANTY WHATSOEVER. You should have received a copy of the license
-        which the software. If not, see <hlink|http://www.gnu.org/licenses/gpl-3.0.html|http://www.gnu.org/licenses/gpl-3.0.html>.
+        This software falls under the <hlink|BSD 3-Clause
+  License|$TEXMACS_PATH/LICENSE>. It comes WITHOUT ANY WARRANTY WHATSOEVER.
+  You should have received a copy of the license with the software. If not,
+  see <hlink|https://opensource.org/license/bsd-3-clause|https://opensource.org/license/bsd-3-clause>.
       </src-license>
     </src-title>
   </active*>
@@ -35,7 +35,7 @@
 
     \;
 
-    Larghezza pagina di default è 3cm. Provato anche 2.5cm
+    Larghezza pagina di default Ã¨ 3cm. Provato anche 2.5cm
   </src-comment>>
 
   <assign|font|math=ENR, concrete>
@@ -57,11 +57,11 @@
   <assign|page-bot|auto>
 
   <active*|<\src-comment>
-    Default classico per book e letter è par-first a 1.5fn e par-par-sep a
-    0fn. 1.5fn può essere ridotto a 1fn.
+    Default classico per book e letter Ã¨ par-first a 1.5fn e par-par-sep a
+    0fn. 1.5fn puÃ² essere ridotto a 1fn.
 
     Nei manuali moderni si usa par-first 0fn e par-par-sep 0.666fn o 0.5fn ma
-    con interlinea a 0.2fn è eccessivo.
+    con interlinea a 0.2fn Ã¨ eccessivo.
 
     Provo ibrido 1fn e 0.5fn.
 
@@ -542,7 +542,7 @@
   grey|<arg|x>>>>>>>
 
   <assign|sasha-document-sf-version|<macro|x|<surround|<vspace*|90pt>|<vspace|0.5fn>|<doc-title-block|<with|font-family|ss|color|<value|midgrey>|<small|Studio
-  di fattibilità><new-line><with|font-family|rm|font-series|bold|color|dark
+  di fattibilitÃ ><new-line><with|font-family|rm|font-series|bold|color|dark
   grey|<arg|x>>>>>>>
 
   <assign|sasha-document-rl-version|<macro|x|<surround|<vspace*|90pt>|<vspace|0.5fn>|<doc-title-block|<with|font-family|ss|color|<value|midgrey>|<small|Relazione
